@@ -1,0 +1,27 @@
+{
+  "name": "Bohra Prayer Guide — Husainali Barodawala Curated",
+  "short_name": "Bohra Prayers",
+  "description": "Year-round guided aamals for Bohras with audio duas and namaaz guidance",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f9fc",
+  "theme_color": "#f4f9fc",
+  "icons": [
+    {
+      "src": "/icons/icon-192.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/icons/icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/icons/apple-touch-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

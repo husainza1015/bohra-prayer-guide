@@ -1,0 +1,31 @@
+# Root-level non-app files
+Audio Files/
+Homescreen lock screen image.jpg
+chat.md
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Next.js
+ramadan-app/.next/
+ramadan-app/out/
+
+# env
+.env*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

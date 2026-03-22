@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#00254b"/>
+      <stop offset="100%" stop-color="#003366"/>
+    </linearGradient>
+    <linearGradient id="moonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffb347"/>
+      <stop offset="100%" stop-color="#e07800"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="192" height="192" rx="40" fill="url(#bg)"/>
+  <!-- Sparkles -->
+  <circle cx="30" cy="38" r="1" fill="#b9d9eb" opacity="0.4"/>
+  <circle cx="160" cy="30" r="0.8" fill="#b9d9eb" opacity="0.3"/>
+  <circle cx="155" cy="140" r="1" fill="#b9d9eb" opacity="0.3"/>
+  <!-- Crescent -->
+  <circle cx="86" cy="80" r="46" fill="url(#moonGrad)" filter="url(#glow)"/>
+  <circle cx="110" cy="66" r="38" fill="#00254b"/>
+  <!-- Star -->
+  <polygon
+    points="128,56 132,68 145,68 135,76 139,88 128,80 117,88 121,76 111,68 124,68"
+    fill="url(#moonGrad)"
+    filter="url(#glow)"
+  />
+  <!-- Bottom label -->
+  <rect x="46" y="148" width="100" height="2" rx="1" fill="#b9d9eb" opacity="0.35"/>
+  <rect x="60" y="158" width="72" height="1.5" rx="0.75" fill="#b9d9eb" opacity="0.2"/>
+</svg>

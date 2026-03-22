@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#00254b"/>
+      <stop offset="100%" stop-color="#003366"/>
+    </linearGradient>
+    <linearGradient id="moonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffb347"/>
+      <stop offset="100%" stop-color="#e07800"/>
+    </linearGradient>
+    <filter id="moonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="starGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <!-- Subtle sky sparkles -->
+  <circle cx="80" cy="100" r="2" fill="#b9d9eb" opacity="0.4"/>
+  <circle cx="420" cy="80" r="1.5" fill="#b9d9eb" opacity="0.3"/>
+  <circle cx="130" cy="380" r="1.5" fill="#b9d9eb" opacity="0.25"/>
+  <circle cx="400" cy="350" r="2" fill="#b9d9eb" opacity="0.35"/>
+  <circle cx="60" cy="260" r="1" fill="#b9d9eb" opacity="0.2"/>
+  <circle cx="450" cy="200" r="1.5" fill="#b9d9eb" opacity="0.3"/>
+  <!-- Crescent moon -->
+  <circle cx="240" cy="220" r="120" fill="url(#moonGrad)" filter="url(#moonGlow)"/>
+  <circle cx="300" cy="185" r="100" fill="#00254b"/>
+  <!-- Soft inner glow on crescent edge -->
+  <circle cx="240" cy="220" r="120" fill="none" stroke="#ffcc80" stroke-width="2" opacity="0.3"/>
+  <!-- Star next to crescent -->
+  <polygon
+    points="340,155 350,180 377,180 356,196 364,222 340,206 316,222 324,196 303,180 330,180"
+    fill="url(#moonGrad)"
+    filter="url(#starGlow)"
+  />
+  <!-- Small decorative stars -->
+  <polygon points="150,120 153,130 163,130 155,136 158,146 150,140 142,146 145,136 137,130 147,130" fill="#ffcc80" opacity="0.5"/>
+  <polygon points="420,280 422,286 428,286 423,290 425,296 420,292 415,296 417,290 412,286 418,286" fill="#ffcc80" opacity="0.4"/>
+  <!-- Bottom text: "Ramadan" in elegant layout -->
+  <text x="256" y="420" text-anchor="middle" font-family="serif" font-size="48" font-weight="700" fill="#b9d9eb" letter-spacing="8" opacity="0.9">AAMALS</text>
+  <rect x="176" y="435" width="160" height="1.5" rx="0.75" fill="#b9d9eb" opacity="0.3"/>
+</svg>
